@@ -114,33 +114,6 @@
       color: #777;
     }
 
-    /* INFO */
-
-    #info {
-      padding: 80px 30px 60px 30px;
-      min-height: 60vh;
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 40px;
-    }
-
-    .info-label {
-      font-size: 12px;
-    }
-
-    .info-text {
-      max-width: 600px;
-    }
-
-    .info-text p {
-      margin-top: 0;
-      margin-bottom: 18px;
-    }
-
-    .contact {
-      margin-top: 40px;
-    }
-
     /* MOBILE */
 
     @media (max-width: 700px) {
@@ -170,11 +143,6 @@
         font-size: 12px;
       }
 
-      #info {
-        padding: 60px 16px 40px 16px;
-        grid-template-columns: 1fr;
-        gap: 24px;
-      }
 
     }
 
@@ -193,8 +161,8 @@
     </div>
 
     <nav>
-      <a href="#work">INDEX</a>
-      <a href="#info">INFO</a>
+      <a href="#work" aria-current="page">WORK</a>
+      <a href="about.html">ABOUT</a>
     </nav>
 
   </header>
@@ -212,7 +180,12 @@
 
     <a href="here-to-stay.html">
       <img
-        src="hole.jp.png"
+        src="images/here-to-stay-1000.webp"
+        srcset="images/here-to-stay-480.webp 480w, images/here-to-stay-720.webp 720w, images/here-to-stay-1000.webp 1000w, images/here-to-stay-1440.webp 1440w, images/here-to-stay-2000.webp 2000w"
+        sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1428px) 70vw, 1000px"
+        width="2704"
+        height="1522"
+        fetchpriority="high"
         alt="Here to Stay"
       >
     </a>
@@ -244,7 +217,12 @@
           rel="noopener noreferrer"
         >
           <img
-            src="you-are-here.jpg"
+            src="images/you-are-here-1000.webp"
+            srcset="images/you-are-here-480.webp 480w, images/you-are-here-720.webp 720w, images/you-are-here-1000.webp 1000w, images/you-are-here-1440.webp 1440w, images/you-are-here-2000.webp 2000w"
+            sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1428px) 70vw, 1000px"
+            width="2704"
+            height="1506"
+            loading="lazy"
             alt="You Are Here"
           >
         </a>
@@ -275,7 +253,12 @@
       <div class="image-wrap">
 
         <img
-          src="to-those-born-after.jpg"
+          src="images/to-those-born-after-1000.webp"
+          srcset="images/to-those-born-after-480.webp 480w, images/to-those-born-after-720.webp 720w, images/to-those-born-after-1000.webp 1000w, images/to-those-born-after-1440.webp 1440w, images/to-those-born-after-2000.webp 2000w"
+          sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1428px) 70vw, 1000px"
+          width="2704"
+          height="1522"
+          loading="lazy"
           alt="To Those Born After"
         >
 
@@ -289,40 +272,6 @@
     </section>
 
   </main>
-
-
-  <!-- INFO -->
-
-  <section id="info">
-
-    <div class="info-label">
-      INFO
-    </div>
-
-<div class="info-text">
-
-  <p>
-    Falk Hobrecht is a filmmaker and artist based in Berlin.
-    He studied documentary film at the University of Fine Arts
-    Hamburg and the École des Beaux-Arts de Marseille.
-  </p>
-
-  <p>
-    His work examines how economic and political processes
-    shape the landscapes we inhabit.
-  </p>
-
-  <p style="margin-top: 40px;">
-    Direction / Cinematography / Research
-  </p>
-
-  <div class="contact">
-    <a href="mailto:mail@falkhobrecht.cc">
-      mail@falkhobrecht.cc
-    </a>
-  </div>
-
-  </section>
 
 </body>
 </html>
