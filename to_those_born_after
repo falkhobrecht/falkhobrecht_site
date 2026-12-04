@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Those Born After — Falk Hobrecht</title>
+  <meta name="description" content="To Those Born After, a 2023 video work by Falk Hobrecht.">
+  <link rel="canonical" href="https://falkhobrecht.cc/to-those-born-after.html">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #111;
+      font: 13px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      opacity: 0.55;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 24px 30px 0;
+      font-size: 12px;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    main {
+      width: 70%;
+      max-width: 1000px;
+      margin: 55px auto 80px;
+    }
+
+    .still {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .project-heading {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    h1, h2 {
+      margin: 0;
+      font-size: inherit;
+      font-weight: normal;
+    }
+
+    .year {
+      color: #777;
+    }
+
+    .text {
+      max-width: 600px;
+      margin-top: 40px;
+    }
+
+    .text p {
+      margin: 0 0 18px;
+    }
+
+    .poem {
+      margin-top: 40px;
+    }
+
+    .poem h2 {
+      margin-bottom: 20px;
+    }
+
+    .poem pre {
+      margin: 0 0 18px;
+      font: inherit;
+      white-space: pre-wrap;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 36px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 18px 16px 0;
+      }
+
+      nav {
+        gap: 16px;
+      }
+
+      main {
+        width: calc(100% - 32px);
+        margin-top: 80px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a href="index.html">FALK HOBRECHT</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html#work">WORK</a>
+      <a href="about.html">ABOUT</a>
+    </nav>
+  </header>
+
+  <main>
+    <img
+      class="still"
+      src="to-those-born-after.jpg"
+      width="2704"
+      height="1522"
+      alt="Still from To Those Born After"
+    >
+
+    <div class="project-heading">
+      <h1>To Those Born After</h1>
+      <span class="year">2023</span>
+    </div>
+
+    <div class="text">
+      <p>This work explores the dialectic montage between word and image, in which meaning emerges from the collision of images. Here, that tension arises between what the spectator sees and what they hear. The work is mainly inspired by Claude Lanzmann’s <em>Shoah</em>, in which spoken testimony changes how we see the places where the Holocaust took place.</p>
+
+      <p>In this video work the spectator sees the surface of a canal in front of the former Sachsenhausen concentration camp, north of Berlin. In the background, Bertolt Brecht reads <em lang="de">An die Nachgeborenen</em> / <em>To Those Born After</em>, the poem from which this work takes its title. At this spot, the ashes of hundreds of victims were dumped to conceal the murders committed at the camp.</p>
+
+      <p>Brecht addresses future generations, reflecting on what it meant to live under Nazi rule and asking those who come after to remember with forbearance those who lived through it. In the context of ongoing genocides, this address also raises a question for the present. What will those who come after us ask about what we saw, what we knew, and how we responded?</p>
+
+      <section class="poem" aria-labelledby="poem-title">
+        <h2 id="poem-title"><em lang="de">An die Nachgeborenen</em> / <em>To Those Born After</em> — Bertolt Brecht</h2>
+
+        <pre>I
+
+Truly, I live in dark times!
+
+The guileless word is folly. A smooth forehead
+Suggests insensitivity. The man who laughs
+Has simply not yet had
+The terrible news.
+
+What kind of times are they, when
+A talk about trees is almost a crime
+Because it implies silence about so many horrors?
+That man there calmly crossing the street
+Is already perhaps beyond the reach of his friends
+Who are in need?
+
+It is true I still earn my keep
+But, believe me, that is only an accident. Nothing
+I do gives me the right to eat my fill.
+By chance I've been spared. (If my luck breaks, I am lost.)
+
+They say to me: Eat and drink! Be glad you have it!
+But how can I eat and drink if I snatch what I eat
+From the starving, and
+My glass of water belongs to one dying of thirst?
+And yet I eat and drink.
+
+I would also like to be wise.
+In the old books it says what wisdom is:
+To shun the strife of the world and to live out
+Your brief time without fear
+Also to get along without violence
+To return good for evil
+Not to fulfill your desires but to forget them
+Is accounted wise.
+All this I cannot do:
+Truly, I live in dark times.
+
+II
+
+I came to the cities in a time of disorder
+When hunger reigned there.
+I came among men in a time of revolt
+And I rebelled with them.
+So passed my time
+Which had been given to me on earth.
+
+My food I ate between battles
+To sleep I lay down among murderers
+Love I practised carelessly
+And nature I looked at without patience.
+So passed my time
+Which had been given to me on earth.
+
+All roads led into the mire in my time.
+My tongue betrayed me to the butchers.
+There was little I could do. But those in power
+Sat safer without me: that was my hope.
+So passed my time
+Which had been given to me on earth.
+
+Our forces were slight. Our goal
+Lay far in the distance
+It was clearly visible, though I myself
+Was unlikely to reach it.
+So passed my time
+Which had been given to me on earth.
+
+III
+
+You who will emerge from the flood
+In which we have gone under
+Remember
+When you speak of our failings
+The dark time too
+Which you have escaped.
+
+For we went, changing countries oftner than our shoes
+Through the wars of the classes, despairing
+When there was injustice only and no rebellion.
+
+And yet we know:
+Hatred, even of meanness
+Contorts the features.
+Anger, even against injustice
+Makes the voice hoarse. Oh, we
+Who wanted to prepare the ground for friendliness
+Could not ourselves be friendly.
+
+But you, when the time comes at last
+And man is a helper to man
+Think of us
+With forbearance.</pre>
+
+        <p><em>German; trans. John Willett, Ralph Manheim &amp; Erich Fried</em></p>
+      </section>
+    </div>
+
+    <a class="back" href="index.html#work">BACK TO WORK</a>
+  </main>
+</body>
+</html>
