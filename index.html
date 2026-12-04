@@ -1,17 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>falk hobrecht — filmmaker</title>
-
   <meta name="description" content="Falk Hobrecht is a Berlin-based filmmaker and artist working with documentary film, moving image and research.">
-
   <link rel="canonical" href="https://falkhobrecht.cc/">
-
-  <!-- SOCIAL / OPEN GRAPH -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <meta property="og:title" content="falk hobrecht — filmmaker">
   <meta property="og:description" content="Falk Hobrecht is a Berlin-based filmmaker and artist working with documentary film, moving image and research.">
@@ -21,15 +17,9 @@
   <meta property="og:image:alt" content="You Are Here — Falk Hobrecht">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:site_name" content="Falk Hobrecht">
-
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- FAVICON -->
-
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
   <style>
-
     * {
       box-sizing: border-box;
     }
@@ -56,17 +46,11 @@
       opacity: 0.55;
     }
 
-    /* HEADER */
-
     header {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      padding: 24px 30px 0 30px;
-      font-size: 12px;
-    }
-
-    .name {
+      padding: 24px 30px 0;
       font-size: 12px;
     }
 
@@ -74,8 +58,6 @@
       display: flex;
       gap: 24px;
     }
-
-    /* MAIN */
 
     main {
       padding-top: 55px;
@@ -85,12 +67,11 @@
       margin-bottom: 150px;
     }
 
-    /* IMAGES */
-
-    .image-wrap {
+    .image-wrap,
+    .caption {
       width: 70%;
       max-width: 1000px;
-      margin: 0 auto;
+      margin-inline: auto;
     }
 
     .project img {
@@ -99,14 +80,10 @@
       height: auto;
     }
 
-    /* CAPTIONS */
-
     .caption {
-      width: 70%;
-      max-width: 1000px;
-      margin: 10px auto 0 auto;
       display: flex;
       justify-content: space-between;
+      margin-top: 10px;
       font-size: 12px;
     }
 
@@ -114,12 +91,9 @@
       color: #777;
     }
 
-    /* MOBILE */
-
     @media (max-width: 700px) {
-
       header {
-        padding: 18px 16px 0 16px;
+        padding: 18px 16px 0;
       }
 
       nav {
@@ -138,77 +112,42 @@
       .caption {
         width: calc(100% - 32px);
       }
-
-      .caption {
-        font-size: 12px;
-      }
-
-
     }
-
   </style>
-
 </head>
 
 <body>
-
-  <!-- HEADER -->
-
   <header>
-
-    <div class="name">
-      FALK HOBRECHT
-    </div>
+    <div>FALK HOBRECHT</div>
 
     <nav>
       <a href="#work" aria-current="page">WORK</a>
       <a href="about.html">ABOUT</a>
     </nav>
-
   </header>
 
-
-  <!-- PROJECTS -->
-
   <main id="work">
+    <section class="project">
+      <div class="image-wrap">
+        <a href="here-to-stay.html">
+          <img
+            src="hole.jp.png"
+            width="2704"
+            height="1522"
+            fetchpriority="high"
+            alt="Here to Stay"
+          >
+        </a>
+      </div>
 
-    <!-- PROJECT 1 -->
-
-<section class="project">
-
-  <div class="image-wrap">
-
-    <a href="here-to-stay.html">
-      <img
-        src="hole.jp.png"
-        width="2704"
-        height="1522"
-        fetchpriority="high"
-        alt="Here to Stay"
-      >
-    </a>
-
-  </div>
-
-  <div class="caption">
-
-    <a href="here-to-stay.html">
-      Here to Stay
-    </a>
-
-    <span class="year">2025—</span>
-
-  </div>
-
-</section>
-
-
-    <!-- PROJECT 2 -->
+      <div class="caption">
+        <a href="here-to-stay.html">Here to Stay</a>
+        <span class="year">2025—</span>
+      </div>
+    </section>
 
     <section class="project">
-
       <div class="image-wrap">
-
         <a
           href="https://projekte.hfbk.net/project/577d8a87-7618-49c8-9904-fc099642e24e"
           target="_blank"
@@ -222,32 +161,20 @@
             alt="You Are Here"
           >
         </a>
-
       </div>
 
       <div class="caption">
-
         <a
           href="https://projekte.hfbk.net/project/577d8a87-7618-49c8-9904-fc099642e24e"
           target="_blank"
           rel="noopener noreferrer"
-        >
-          You Are Here
-        </a>
-
+        >You Are Here</a>
         <span class="year">2024</span>
-
       </div>
-
     </section>
 
-
-    <!-- PROJECT 3 -->
-
     <section class="project">
-
       <div class="image-wrap">
-
         <img
           src="to-those-born-after.jpg"
           width="2704"
@@ -255,17 +182,13 @@
           loading="lazy"
           alt="To Those Born After"
         >
-
       </div>
 
       <div class="caption">
         <span>To Those Born After</span>
         <span class="year">2023</span>
       </div>
-
     </section>
-
   </main>
-
 </body>
 </html>
